@@ -1478,22 +1478,6 @@ async function run() {
 
 <div align="center">${topBento}</div>
 
-<details>
-<summary><b>More GitHub stats &amp; activity</b></summary>
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=${profile.username}&theme=github-dark-blue&hide_border=true&background=121212&ring=4100F5&fire=CDF564&currStreakLabel=CDF564&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=94A3B8&dates=64748B">
-    <img src="https://streak-stats.demolab.com?user=${profile.username}&theme=default&hide_border=true&ring=4100F5&fire=4100F5&currStreakLabel=4100F5" width="72%" alt="GitHub Streak Stats">
-  </picture>
-  <br><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=${profile.username}&theme=react-dark&hide_border=true&area=true&bg_color=121212&color=94A3B8&line=4100F5&point=CDF564">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=${profile.username}&theme=minimal&hide_border=true&area=true&bg_color=FFFFFF&color=121212&line=4100F5&point=4100F5" width="100%" alt="GitHub Contribution Activity Graph">
-  </picture>
-</div>
-</details>
-
 <div align="center"><a href="mailto:${profile.email}"><img src="cards/footer.svg" width="100%" alt="Let's build something impactful together"></a><a href="${profile.portfolioUrl}"><img src="cards/cta-portfolio.svg" width="33.33%" alt="Launch Portfolio"></a><a href="${profile.linkedinUrl}"><img src="cards/cta-linkedin.svg" width="33.33%" alt="Connect on LinkedIn"></a><a href="mailto:${profile.email}"><img src="cards/cta-email.svg" width="33.33%" alt="Send Direct Email"></a></div>
 `;
 
