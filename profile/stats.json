@@ -58,7 +58,7 @@
     },
     {
       "name": "Strategiku",
-      "desc": "Strategic business & product management planner web application.",
+      "desc": "Business growth intelligence & AI advisory platform for MSMEs.",
       "lang": "TypeScript",
       "stars": 1,
       "url": "https://github.com/Couraa0/Strategiku",
@@ -305,5 +305,5 @@
   "activeDays": 118,
   "longestStreak": 7,
   "currentStreak": 4,
-  "generatedAt": "2026-12-20T11:44:42.792Z"
+  "generatedAt": "2026-12-20T12:07:02.852Z"
 }
