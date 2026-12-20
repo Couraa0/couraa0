@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="Portfolio — mrakha.my.id">
+<title>Portfolio — mrakha.my.id</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .9s cubic-bezier(.2,.8,.2,1) both}
+.drift{animation:drift .9s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 7s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.shine{animation:shine 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes drift{from{opacity:0;transform:translate(24px,-16px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><path d="M30 0H254A30 30 0 0 1 254 60H30A30 30 0 0 1 30 0Z"/></clipPath></defs>
+<g transform="translate(8 8)">
+<path d="M30 0H254A30 30 0 0 1 254 60H30A30 30 0 0 1 30 0Z" fill="#CDF564" stroke="#B5E042" stroke-width="1"/>
+<g clip-path="url(#card)"></g>
+<circle cx="32" cy="30" r="18" fill="#121212" fill-opacity="0.14"/><g transform="translate(23 21) scale(0.75)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 6h-3.17a14.4 14.4 0 0 0-1.48-3.64A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.93 1.2 1.68 2.52 2.13 3.96H9.87c.45-1.44 1.2-2.76 2.13-3.96ZM4.26 14a7.8 7.8 0 0 1 0-4h3.58a15.3 15.3 0 0 0-.14 2c0 .68.05 1.35.14 2H4.26Zm.81 2h3.17c.36 1.32.86 2.54 1.48 3.64A8.03 8.03 0 0 1 5.07 16Zm3.17-8H5.07a8.03 8.03 0 0 1 4.65-3.64A14.4 14.4 0 0 0 8.24 8ZM12 19.96c-.93-1.2-1.68-2.52-2.13-3.96h4.26c-.45 1.44-1.2 2.76-2.13 3.96ZM14.48 14H9.52a13.4 13.4 0 0 1-.17-2c0-.68.06-1.35.17-2h4.96c.11.65.17 1.32.17 2s-.06 1.35-.17 2Zm-.2 5.64c.62-1.1 1.12-2.32 1.48-3.64h3.17a8.03 8.03 0 0 1-4.65 3.64ZM16.16 14c.09-.65.14-1.32.14-2s-.05-1.35-.14-2h3.58a7.8 7.8 0 0 1 0 4h-3.58Z" fill="#121212"/></g><text x="60" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="15.5" font-weight="800" letter-spacing="-0.39" fill="#121212">Portfolio</text><text x="60" y="46" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.39" fill="#121212" fill-opacity="0.85">mrakha.my.id</text><g class="pop" style="animation-delay:0.20s"><path d="M253 15H253A15 15 0 0 1 253 45H253A15 15 0 0 1 253 15Z" fill="#121212"/><path d="M249 34L257 26M251 26H257V32" fill="none" stroke="#CDF564" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

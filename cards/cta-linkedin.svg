@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="LinkedIn — /in/rakha05">
+<title>LinkedIn — /in/rakha05</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .9s cubic-bezier(.2,.8,.2,1) both}
+.drift{animation:drift .9s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 7s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.shine{animation:shine 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes drift{from{opacity:0;transform:translate(24px,-16px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><path d="M30 0H254A30 30 0 0 1 254 60H30A30 30 0 0 1 30 0Z"/></clipPath></defs>
+<g transform="translate(8 8)">
+<path d="M30 0H254A30 30 0 0 1 254 60H30A30 30 0 0 1 30 0Z" fill="#4100F5" stroke="#581EFF" stroke-width="1"/>
+<g clip-path="url(#card)"></g>
+<circle cx="32" cy="30" r="18" fill="#FFFFFF" fill-opacity="0.14"/><g transform="translate(23 21) scale(0.75)"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" fill="#FFFFFF"/></g><text x="60" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="15.5" font-weight="800" letter-spacing="-0.39" fill="#FFFFFF">LinkedIn</text><text x="60" y="46" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.39" fill="#FFFFFF" fill-opacity="0.85">/in/rakha05</text><g class="pop" style="animation-delay:0.20s"><path d="M253 15H253A15 15 0 0 1 253 45H253A15 15 0 0 1 253 15Z" fill="#CDF564"/><path d="M249 34L257 26M251 26H257V32" fill="none" stroke="#121212" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

@@ -1,0 +1,309 @@
+{
+  "publicRepos": 29,
+  "followers": 7,
+  "totalContributions": 706,
+  "currentYearContributions": 630,
+  "yearlyTotals": {
+    "2025": 76,
+    "2026": 630
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 55,
+      "color": "#3178C6"
+    },
+    {
+      "name": "PHP",
+      "pct": 29,
+      "color": "#777BB4"
+    },
+    {
+      "name": "Java",
+      "pct": 8,
+      "color": "#F89820"
+    },
+    {
+      "name": "CSS",
+      "pct": 5,
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Dart",
+      "pct": 2,
+      "color": "#00B4AB"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 1,
+      "color": "#F7DF1E"
+    }
+  ],
+  "topRepos": [
+    {
+      "name": "My-Portofolio",
+      "desc": "Interactive 3D portfolio, Bio Hub, Admin CMS & Coura AI assistant.",
+      "lang": "TypeScript",
+      "stars": 1,
+      "url": "https://github.com/Couraa0/My-Portofolio",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "telukambulu",
+      "desc": "Official digital portal & public services web app for Telukambulu Village.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/Couraa0/telukambulu",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "Strategiku",
+      "desc": "Strategic business & product management planner web application.",
+      "lang": "TypeScript",
+      "stars": 1,
+      "url": "https://github.com/Couraa0/Strategiku",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "Invest",
+      "desc": "Source code repository untuk website Invest-AI.",
+      "lang": "TypeScript",
+      "stars": 1,
+      "url": "https://github.com/Couraa0/Invest",
+      "updated": "2026-12-07"
+    },
+    {
+      "name": "Cinanjung",
+      "desc": "Digital village information system & community showcase platform.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/Couraa0/Cinanjung",
+      "updated": "2026-11-18"
+    },
+    {
+      "name": "Cibunian",
+      "desc": "Software repository built with TypeScript.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/Couraa0/Cibunian",
+      "updated": "2026-11-16"
+    }
+  ],
+  "recentGrid": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    2,
+    1,
+    0
+  ],
+  "monthly": [
+    {
+      "ym": "2026-01",
+      "label": "J",
+      "count": 0
+    },
+    {
+      "ym": "2026-02",
+      "label": "F",
+      "count": 55
+    },
+    {
+      "ym": "2026-03",
+      "label": "M",
+      "count": 80
+    },
+    {
+      "ym": "2026-04",
+      "label": "A",
+      "count": 38
+    },
+    {
+      "ym": "2026-05",
+      "label": "M",
+      "count": 92
+    },
+    {
+      "ym": "2026-06",
+      "label": "J",
+      "count": 102
+    },
+    {
+      "ym": "2026-07",
+      "label": "J",
+      "count": 77
+    },
+    {
+      "ym": "2026-08",
+      "label": "A",
+      "count": 61
+    },
+    {
+      "ym": "2026-09",
+      "label": "S",
+      "count": 13
+    },
+    {
+      "ym": "2026-10",
+      "label": "O",
+      "count": 15
+    },
+    {
+      "ym": "2026-11",
+      "label": "N",
+      "count": 45
+    },
+    {
+      "ym": "2026-12",
+      "label": "D",
+      "count": 52
+    }
+  ],
+  "weekday": [
+    103,
+    89,
+    41,
+    95,
+    90,
+    137,
+    75
+  ],
+  "activeDays": 118,
+  "longestStreak": 7,
+  "currentStreak": 4,
+  "generatedAt": "2026-12-20T11:44:42.792Z"
+}

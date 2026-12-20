@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="168" viewBox="0 0 300 168" role="img" aria-label="Cibunian (TypeScript)">
+<title>Cibunian (TypeScript)</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .9s cubic-bezier(.2,.8,.2,1) both}
+.drift{animation:drift .9s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 7s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.shine{animation:shine 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes drift{from{opacity:0;transform:translate(24px,-16px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><path d="M45 0H239C279.95 0 284 4.05 284 45V107C284 147.95 279.95 152 239 152H45C4.05 152 0 147.95 0 107V45C0 4.05 4.05 0 45 0Z"/></clipPath></defs>
+<g transform="translate(8 8)">
+<path d="M45 0H239C279.95 0 284 4.05 284 45V107C284 147.95 279.95 152 239 152H45C4.05 152 0 147.95 0 107V45C0 4.05 4.05 0 45 0Z" fill="#F5F4F0" stroke="#E4E2DA" stroke-width="1"/>
+<g clip-path="url(#card)"><circle cx="268" cy="18" r="44" fill="#3178C6" fill-opacity="0.1"/></g>
+<path d="M29 16H85A11 11 0 0 1 85 38H29A11 11 0 0 1 29 16Z" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1"/><text x="28" y="30.32" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.38" fill="#121212">TypeScript</text><circle cx="86" cy="27" r="3" fill="#3178C6"/><g class="pop" style="animation-delay:0.20s"><path d="M254 15H254A12 12 0 0 1 254 39H254A12 12 0 0 1 254 15Z" fill="#FFFFFF"/><path d="M250 31L258 23M252 23H258V29" fill="none" stroke="#121212" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="18" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.45" fill="#121212" class="rise">Cibunian</text><text x="18" y="89" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0" fill="#55534E">Software repository built with</text><text x="18" y="105" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0" fill="#55534E">TypeScript.</text><line x1="18" y1="120" x2="266" y2="120" stroke="#E4E2DA" stroke-width="1"/><text x="18" y="137" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="700" letter-spacing="0.37" fill="#4100F5">ACTIVE REPO</text><text x="266" y="137" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.37" fill="#8A877F" text-anchor="end">2026-11-16</text>
+</g>
+</svg>

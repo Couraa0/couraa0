@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Recently updated — 29 PUBLIC REPOS">
+<title>Recently updated — 29 PUBLIC REPOS</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .9s cubic-bezier(.2,.8,.2,1) both}
+.drift{animation:drift .9s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 7s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.shine{animation:shine 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes drift{from{opacity:0;transform:translate(24px,-16px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><path d="M44 0H840C880.04 0 884 3.96 884 44V44C884 84.04 880.04 88 840 88H44C3.96 88 0 84.04 0 44V44C0 3.96 3.96 0 44 0Z"/></clipPath></defs>
+<g transform="translate(8 8)">
+<path d="M44 0H840C880.04 0 884 3.96 884 44V44C884 84.04 880.04 88 840 88H44C3.96 88 0 84.04 0 44V44C0 3.96 3.96 0 44 0Z" fill="#F5F4F0" stroke="#E4E2DA" stroke-width="1"/>
+<g clip-path="url(#card)"><g transform="rotate(-12 794 44)"><path d="M745 28H843A16 16 0 0 1 843 60H745A16 16 0 0 1 745 28Z" fill="#2DD4BF" fill-opacity="0.14"/></g><circle cx="850" cy="44" r="28" fill="none" stroke="#2DD4BF" stroke-width="1.2" stroke-opacity="0.18"/><circle cx="850" cy="44" r="42" fill="none" stroke="#2DD4BF" stroke-width="1.2" stroke-opacity="0.18"/><circle cx="736" cy="30" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="746" cy="30" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="756" cy="30" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="766" cy="30" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="736" cy="40" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="746" cy="40" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="756" cy="40" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="766" cy="40" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="736" cy="50" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="746" cy="50" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="756" cy="50" r="1.8" fill="#8A877F" fill-opacity="0.25"/><circle cx="766" cy="50" r="1.8" fill="#8A877F" fill-opacity="0.25"/></g>
+<path d="M36 32Q38.64 41.36 48 44Q38.64 46.64 36 56Q33.36 46.64 24 44Q33.36 41.36 36 32Z" fill="#2DD4BF" class="spin" style="animation-delay:0.15s"/><text x="62" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.73" fill="#121212" class="rise">Recently updated</text><g class="fade" style="animation-delay:0.15s"><path d="M657 31H845A13 13 0 0 1 845 57H657A13 13 0 0 1 657 31Z" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1"/><text x="656" y="47.5" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.4" fill="#121212">03 // SHIPPED · 29 PUBLIC REPOS</text></g>
+</g>
+</svg>

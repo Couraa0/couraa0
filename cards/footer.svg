@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266" role="img" aria-label="Collaborate with M. Rakha Syamputra">
+<title>Collaborate with M. Rakha Syamputra</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin .9s cubic-bezier(.2,.8,.2,1) both}
+.drift{animation:drift .9s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 7s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.shine{animation:shine 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes spin{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes drift{from{opacity:0;transform:translate(24px,-16px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><path d="M45 0H839C879.95 0 884 4.05 884 45V205C884 245.95 879.95 250 839 250H45C4.05 250 0 245.95 0 205V45C0 4.05 4.05 0 45 0Z"/></clipPath></defs>
+<g transform="translate(8 8)">
+<path d="M45 0H839C879.95 0 884 4.05 884 45V205C884 245.95 879.95 250 839 250H45C4.05 250 0 245.95 0 205V45C0 4.05 4.05 0 45 0Z" fill="#121212" stroke="#232836" stroke-width="1"/>
+<g clip-path="url(#card)"><circle cx="792" cy="48" r="142" fill="#4100F5" fill-opacity="0.44" class="float"/><circle cx="52" cy="236" r="88" fill="#CDF564" fill-opacity="0.18"/><g transform="rotate(-22 752 186)" class="drift"><path d="M706 165H798A21 21 0 0 1 798 207H706A21 21 0 0 1 706 165Z" fill="#F573A0" fill-opacity="0.85"/></g><g transform="translate(662 110) scale(1.05)" opacity="0.72"><path d="M0 16 Q16 0 32 16 T64 16 T96 16 T128 16" fill="none" stroke="#FF6B3D" stroke-width="4.5" stroke-linecap="round"/></g><circle cx="738" cy="34" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="750" cy="34" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="762" cy="34" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="774" cy="34" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="786" cy="34" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="738" cy="46" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="750" cy="46" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="762" cy="46" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="774" cy="46" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="786" cy="46" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="738" cy="58" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="750" cy="58" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="762" cy="58" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="774" cy="58" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><circle cx="786" cy="58" r="2.2" fill="#F4F1EA" fill-opacity="0.35"/><path d="M826 48Q829.96 62.04 844 66Q829.96 69.96 826 84Q822.04 69.96 808 66Q822.04 62.04 826 48Z" fill="#F4F1EA" class="spin" style="animation-delay:0.35s"/><filter id="gr1" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="43" result="n"/><feColorMatrix type="saturate" values="0" in="n" result="g"/><feComponentTransfer in="g"><feFuncA type="linear" slope="0.04"/></feComponentTransfer></filter><rect width="884" height="250" filter="url(#gr1)" style="pointer-events:none"/></g>
+<text x="42" y="48" font-family="&quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.44" fill="#CDF564">LET'S COLLABORATE</text><text x="42" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.25" fill="#F4F1EA" class="rise" style="animation-delay:0.06s">Let's build something</text><text x="42" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.3" fill="#CDF564" class="rise" style="animation-delay:0.12s">together.</text><text x="42" y="212" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0" fill="#C9C6BF">IT Project Manager · Fullstack Software Developer · M. Rakha Syamputra © 2026</text>
+</g>
+</svg>

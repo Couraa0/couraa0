@@ -1,0 +1,184 @@
+{
+  "username": "Couraa0",
+  "name": "M. Rakha Syamputra",
+  "firstName": "M. Rakha",
+  "lastName": "Syamputra",
+  "headline": "IT Project Manager & Fullstack Engineer",
+  "subheadline": "Bridging Agile product strategy with fullstack web, AI & cloud systems.",
+  "location": "Bekasi, Indonesia",
+  "status": "Open to Work",
+  "portfolioUrl": "https://www.mrakha.my.id",
+  "bioUrl": "https://bio.mrakha.my.id",
+  "linkedinUrl": "https://www.linkedin.com/in/rakha05",
+  "githubUrl": "https://github.com/Couraa0",
+  "instagramUrl": "https://www.instagram.com/couraa0",
+  "whatsappUrl": "https://wa.me/6287871310560",
+  "email": "muhammadrakhasyamputra@gmail.com",
+  "metrics": {
+    "shippedProjects": "24+",
+    "awardsAndCerts": "31",
+    "gpa": "3.97"
+  },
+  "now": [
+    {
+      "tag": "ENGINEERING",
+      "logoKey": "metland",
+      "title": "PT Metland Tbk",
+      "subtitle": "Web Developer (Dec 2026 - Now)",
+      "detail": "Laravel MVC · SQL Server · PGSQL"
+    },
+    {
+      "tag": "ACADEMIC",
+      "logoKey": "unsika",
+      "title": "S1 Information Systems",
+      "subtitle": "UNSIKA · GPA 3.97 / 4.00",
+      "detail": "Dean's List · 2023 - 2027"
+    },
+    {
+      "tag": "VENTURE & AI",
+      "logoKey": "tixchain",
+      "title": "Tixchain.id & AI",
+      "subtitle": "Co-Founder & Product Builder",
+      "detail": "Web3 · Groq LLM · Smart Apps"
+    }
+  ],
+  "experiences": [
+    {
+      "period": "DEC 2026 - NOW",
+      "logoKey": "metland",
+      "role": "Web Developer",
+      "org": "PT Metland Tbk",
+      "note": "Laravel, PHP, SQL Server & Production Ops"
+    },
+    {
+      "period": "AUG - DEC 2025",
+      "logoKey": "citiasia",
+      "role": "IT Project Manager",
+      "org": "Citiasia Internasional",
+      "note": "GovTech SVE, AIFA & CSA · Agile Scrum"
+    },
+    {
+      "period": "JUN - JUL 2026",
+      "logoKey": "blockdev",
+      "role": "Builder Fellow (AI)",
+      "org": "Blockdev",
+      "note": "LLMs, RAG Pipelines & Prompt Engineering"
+    },
+    {
+      "period": "2023 - NOW",
+      "logoKey": "tixchain",
+      "role": "Co-Founder",
+      "org": "Tixchain.id",
+      "note": "Web3 NFT Ticketing · Product Strategy"
+    }
+  ],
+  "honors": [
+    {
+      "year": "2026",
+      "logoKey": "nexora",
+      "title": "1st Place | National Business",
+      "issuer": "Nexora Business Society (SatuHalal)"
+    },
+    {
+      "year": "2026",
+      "logoKey": "unnes",
+      "extraLogoKey": "fasilkom",
+      "title": "2nd Place | Business Plan (2x)",
+      "issuer": "UNNES Creative Fest & Fasilkom Fest"
+    },
+    {
+      "year": "2026",
+      "logoKey": "microsoft",
+      "title": "Top 10 | AI Impact Challenge",
+      "issuer": "Dicoding Indonesia x Microsoft Azure"
+    },
+    {
+      "year": "2025",
+      "logoKey": "citiasia",
+      "title": "Best Mentee & HAKI Holder",
+      "issuer": "Citiasia Inc. · DJKI Kemenkumham"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "investai",
+      "bannerKey": "investai",
+      "badge": "FINTECH AI · TOP 10",
+      "title": "InvestAI",
+      "desc": "AI-powered stock education & paper-trading simulator built on Azure.",
+      "stack": ["React", "TypeScript", "Azure SQL"],
+      "url": "https://invest-ai.my.id"
+    },
+    {
+      "slug": "dimsum-ratu",
+      "bannerKey": "dimsum",
+      "badge": "FULLSTACK · F&B",
+      "title": "E-Commerce Dimsum Ratu",
+      "desc": "End-to-end F&B e-commerce platform for high-speed dimsum ordering.",
+      "stack": ["React", "Node.js", "MongoDB"],
+      "url": "https://dimsum-ratu.vercel.app/"
+    },
+    {
+      "slug": "strategiku",
+      "bannerKey": "strategiku",
+      "badge": "FULLSTACK · AI GROWTH",
+      "title": "Strategiku",
+      "desc": "Business growth intelligence & AI advisory platform for MSMEs.",
+      "stack": ["Vite", "TypeScript", "Supabase"],
+      "url": "https://www.strategiku.my.id/"
+    },
+    {
+      "slug": "satutani-mobile",
+      "bannerKey": "satutani",
+      "badge": "LEAD · AGRI MOBILE",
+      "title": "SatuTani Mobile",
+      "desc": "Smart agri-food mobile ecosystem with AI crop diagnosis & supply chain.",
+      "stack": ["Flutter", "Supabase", "Nest.js"],
+      "url": "https://satutani.my.id"
+    },
+    {
+      "slug": "telukambulu",
+      "bannerKey": "telukambulu",
+      "badge": "FULLSTACK · GOVTECH",
+      "title": "Telukambulu Portal",
+      "desc": "Official digital village portal & public service CMS for Telukambulu.",
+      "stack": ["React", "Express", "PostgreSQL"],
+      "url": "https://www.telukambulu.com"
+    },
+    {
+      "slug": "desava",
+      "bannerKey": "desava",
+      "badge": "CTO · 2ND PLACE",
+      "title": "DESAVA Ecosystem",
+      "desc": "Territorial circular intelligence platform with AI eco-scanner.",
+      "stack": ["React", "Tailwind", "AI Vision"],
+      "url": "https://desava.vercel.app/"
+    }
+  ],
+  "repoDescriptions": {
+    "My-Portofolio": "Interactive 3D portfolio, Bio Hub, Admin CMS & Coura AI assistant.",
+    "telukambulu": "Official digital portal & public services web app for Telukambulu Village.",
+    "couraa0": "Automated Bento SVG GitHub Profile generator & dynamic stats workspace.",
+    "Strategiku": "Business growth intelligence & AI advisory platform for MSMEs.",
+    "Invest": "AI-powered Indonesian stock research, technical signals & simulator.",
+    "Cinanjung": "Digital village information system & community showcase platform."
+  },
+  "stack": [
+    {
+      "category": "FRONTEND & MOBILE",
+      "items": "TypeScript · React · Next.js · Vue.js · Tailwind · Vite · Flutter"
+    },
+    {
+      "category": "BACKEND & LANGUAGES",
+      "items": "Laravel · PHP · NestJS · Node.js · Express · Go · Java · Python"
+    },
+    {
+      "category": "DATA & CLOUD INFRA",
+      "items": "PostgreSQL · MySQL · MongoDB · SQL Server · Supabase · Docker · Azure · Cloudflare"
+    },
+    {
+      "category": "TOOLS, AI & AGILE PM",
+      "items": "Git · GitHub · VS Code · Notion · Figma · n8n · Groq AI · Ollama"
+    }
+  ]
+}
