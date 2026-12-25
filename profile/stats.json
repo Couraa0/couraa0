@@ -1,11 +1,11 @@
 {
-  "publicRepos": 30,
+  "publicRepos": 31,
   "followers": 7,
-  "totalContributions": 722,
-  "currentYearContributions": 646,
+  "totalContributions": 725,
+  "currentYearContributions": 649,
   "yearlyTotals": {
     "2025": 76,
-    "2026": 646
+    "2026": 649
   },
   "languages": [
     {
@@ -41,12 +41,12 @@
   ],
   "topRepos": [
     {
-      "name": "Haekal-Porto",
-      "desc": "Haekal | Portofolio",
-      "lang": "TypeScript",
+      "name": "Finance",
+      "desc": "Software repository built with modern web tools.",
+      "lang": "Code",
       "stars": 0,
-      "url": "https://github.com/Couraa0/Haekal-Porto",
-      "updated": "2026-12-22"
+      "url": "https://github.com/Couraa0/Finance",
+      "updated": "2026-12-25"
     },
     {
       "name": "My-Portofolio",
@@ -54,7 +54,15 @@
       "lang": "TypeScript",
       "stars": 1,
       "url": "https://github.com/Couraa0/My-Portofolio",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
+    },
+    {
+      "name": "Haekal-Porto",
+      "desc": "Haekal | Portofolio",
+      "lang": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/Couraa0/Haekal-Porto",
+      "updated": "2026-12-25"
     },
     {
       "name": "telukambulu",
@@ -79,18 +87,9 @@
       "stars": 1,
       "url": "https://github.com/Couraa0/Invest",
       "updated": "2026-12-07"
-    },
-    {
-      "name": "Cinanjung",
-      "desc": "Digital village information system & community showcase platform.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "url": "https://github.com/Couraa0/Cinanjung",
-      "updated": "2026-11-18"
     }
   ],
   "recentGrid": [
-    1,
     1,
     0,
     0,
@@ -229,7 +228,8 @@
     2,
     1,
     0,
-    0
+    0,
+    1
   ],
   "monthly": [
     {
@@ -290,7 +290,7 @@
     {
       "ym": "2026-12",
       "label": "D",
-      "count": 68
+      "count": 71
     }
   ],
   "weekday": [
@@ -299,11 +299,11 @@
     45,
     95,
     90,
-    137,
+    140,
     75
   ],
-  "activeDays": 121,
+  "activeDays": 122,
   "longestStreak": 7,
-  "currentStreak": 0,
-  "generatedAt": "2026-12-24T06:54:26.593Z"
+  "currentStreak": 1,
+  "generatedAt": "2026-12-25T07:13:14.093Z"
 }
