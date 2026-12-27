@@ -1,11 +1,11 @@
 {
   "publicRepos": 31,
   "followers": 7,
-  "totalContributions": 737,
-  "currentYearContributions": 661,
+  "totalContributions": 741,
+  "currentYearContributions": 665,
   "yearlyTotals": {
     "2025": 76,
-    "2026": 661
+    "2026": 665
   },
   "languages": [
     {
@@ -41,20 +41,12 @@
   ],
   "topRepos": [
     {
-      "name": "My-Portofolio",
-      "desc": "Rakha | Web Portofolio",
-      "lang": "TypeScript",
-      "stars": 1,
-      "url": "https://github.com/Couraa0/My-Portofolio",
-      "updated": "2026-12-26"
-    },
-    {
       "name": "Finance",
       "desc": "Software repository built with TypeScript.",
       "lang": "TypeScript",
       "stars": 0,
       "url": "https://github.com/Couraa0/Finance",
-      "updated": "2026-12-25"
+      "updated": "2026-12-27"
     },
     {
       "name": "Haekal-Porto",
@@ -62,7 +54,15 @@
       "lang": "TypeScript",
       "stars": 0,
       "url": "https://github.com/Couraa0/Haekal-Porto",
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
+    },
+    {
+      "name": "My-Portofolio",
+      "desc": "Rakha | Web Portofolio",
+      "lang": "TypeScript",
+      "stars": 1,
+      "url": "https://github.com/Couraa0/My-Portofolio",
+      "updated": "2026-12-26"
     },
     {
       "name": "telukambulu",
@@ -91,7 +91,6 @@
   ],
   "recentGrid": [
     0,
-    0,
     1,
     1,
     1,
@@ -229,6 +228,7 @@
     0,
     0,
     3,
+    1,
     1
   ],
   "monthly": [
@@ -290,20 +290,20 @@
     {
       "ym": "2026-12",
       "label": "D",
-      "count": 83
+      "count": 87
     }
   ],
   "weekday": [
-    108,
+    109,
     96,
     45,
     95,
     90,
     151,
-    76
+    79
   ],
-  "activeDays": 123,
+  "activeDays": 124,
   "longestStreak": 7,
-  "currentStreak": 2,
-  "generatedAt": "2026-12-26T06:52:32.696Z"
+  "currentStreak": 3,
+  "generatedAt": "2026-12-27T06:44:49.181Z"
 }
