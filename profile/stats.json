@@ -1,11 +1,11 @@
 {
   "publicRepos": 31,
   "followers": 7,
-  "totalContributions": 755,
-  "currentYearContributions": 679,
+  "totalContributions": 779,
+  "currentYearContributions": 703,
   "yearlyTotals": {
     "2025": 76,
-    "2026": 679
+    "2026": 703
   },
   "languages": [
     {
@@ -46,7 +46,7 @@
       "lang": "TypeScript",
       "stars": 1,
       "url": "https://github.com/Couraa0/My-Portofolio",
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     {
       "name": "Finance",
@@ -90,7 +90,6 @@
     }
   ],
   "recentGrid": [
-    1,
     3,
     2,
     0,
@@ -229,7 +228,8 @@
     1,
     1,
     2,
-    1
+    3,
+    2
   ],
   "monthly": [
     {
@@ -290,20 +290,20 @@
     {
       "ym": "2026-12",
       "label": "D",
-      "count": 101
+      "count": 125
     }
   ],
   "weekday": [
     109,
     99,
     52,
-    99,
-    90,
+    113,
+    100,
     151,
     79
   ],
-  "activeDays": 127,
+  "activeDays": 128,
   "longestStreak": 7,
-  "currentStreak": 6,
-  "generatedAt": "2026-12-30T07:29:19.138Z"
+  "currentStreak": 7,
+  "generatedAt": "2026-12-31T07:33:48.422Z"
 }
